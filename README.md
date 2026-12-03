@@ -35,6 +35,16 @@
   <img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite" height="40" />
 </div>
 
+## 🐍 Contributions
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ZIUGOD/ZIUGOD/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ZIUGOD/ZIUGOD/output/github-snake.svg" />
+    <img alt="github-snake" src="https://raw.githubusercontent.com/ZIUGOD/ZIUGOD/output/github-snake.svg" />
+  </picture>
+</p>
+
 <!-- FOOTER -->
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=00ff00&height=125&section=footer" />
