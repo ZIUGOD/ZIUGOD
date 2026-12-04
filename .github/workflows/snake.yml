@@ -2,7 +2,7 @@ name: Generate snake
 
 on:
   schedule:
-    - cron: "0 */12 * * *"   # atualiza a cada 12h
+    - cron: "0 */1 * * *"   # 1h
   workflow_dispatch:          # permite rodar manualmente
   push:
     branches: [main]
